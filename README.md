@@ -23,7 +23,7 @@ P5 consumes applied P4 replacement/return decisions, books original-goods collec
 
 ## Run locally
 
-Prerequisites: Docker Desktop with Compose; Python 3.12 for tests. No API keys are needed for the default demonstration. Inspect existing stacks first: run one stack at a time and preserve each registry with its matching engine data. See the [run guide](docs/RUNNING.md) before changing datasets or resuming a verification stack.
+Prerequisites: Docker Desktop with Compose; Python 3.12 for tests. No API keys are needed for the default demonstration. Inspect existing stacks first: run one stack at a time and preserve each registry with its matching engine data.
 
 From the repository root:
 
@@ -35,7 +35,7 @@ python3 tools/demo.py
 
 Wait for health status `ready`. The API is at `http://localhost:5001`; Operate is at `http://localhost:8081` (local development login: `demo` / `demo`). Stop with `docker compose stop` to preserve data.
 
-A fresh dataset has five products, 20 crates each, two vehicles and three recipients. Each shipment contains one product and batch. The [run guide](docs/RUNNING.md) covers the catalogue, demonstration sequence, configuration and recovery.
+A fresh dataset has five products, 20 crates each, two vehicles and three recipients. Each shipment contains one product and batch.
 
 ## Repository and documentation
 
