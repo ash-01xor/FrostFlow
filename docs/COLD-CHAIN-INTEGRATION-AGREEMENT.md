@@ -190,7 +190,7 @@ The committed live check is `python stage_tests/check_stage1.py`. It needs fresh
 
 #### Verified integration and remaining work
 
-P2/P3 integration was merged through [PR #4](https://github.com/ash-01xor/FrostFlow/pull/4) and [PR #5](https://github.com/ash-01xor/FrostFlow/pull/5); the smoke helper and final evidence were merged through [PR #6](https://github.com/ash-01xor/FrostFlow/pull/6). The reports distinguish actual live execution, local DCR replay and historical external checks. See [the evidence table](RUNNING.md#evidence-what-was-verified-and-where) for tested revisions and commands.
+P2/P3 integration was merged through [PR #4](https://github.com/ash-01xor/FrostFlow/pull/4) and [PR #5](https://github.com/ash-01xor/FrostFlow/pull/5); the smoke helper and final evidence were merged through [PR #6](https://github.com/ash-01xor/FrostFlow/pull/6). The reports distinguish actual live execution, local DCR replay and historical external checks. See [the merged-main verification record](../compliance/merged-main-verification.json) for the integrated smoke revision and outcomes; process-specific reports retain their original scope.
 
 | Implemented and verified boundary | Evidence |
 | --- | --- |

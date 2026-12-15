@@ -184,7 +184,7 @@
     "runtime/final-readiness/main-claim.json": "8d96cc6f808b328a00f236765b61ca6aedc39d598f79569b9e37083c47b25fde",
     "runtime/final-readiness/main-engine-ends.json": "5049588a54becfa7b690e6160138bdf522d4e196a3516d8dc905e79231ef3fab"
   },
-  "historicalReport": "compliance/historical/merged-main-70d1a1b.json",
+  "historicalReport": "https://github.com/ash-01xor/FrostFlow/blob/a1fce9a1eeae9a88858615df35a1455843acbb52/compliance/historical/merged-main-70d1a1b.json",
   "fullP5P6Verification": "compliance/p6/review22/verification.json",
   "limits": [
     "This smoke uses the labelled quality-disposition stand-in. It does not rerun full P4/P5 investigations; those separately tested application/model sources are unchanged.",

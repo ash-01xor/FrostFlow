@@ -104,7 +104,7 @@
     "path": "runtime/foundation/p3-evidence.json",
     "sha256": "b40874439b3364339821c98c4c278497f27253b18a099938389db620b2211f2d"
   },
-  "historicalEvidence": "history/552945d/verification.json",
+  "historicalEvidence": "https://github.com/ash-01xor/FrostFlow/blob/a1fce9a1eeae9a88858615df35a1455843acbb52/compliance/p3/history/552945d/verification.json",
   "forbiddenUnfinalizedAdmission": {
     "valid": false,
     "accepting": false,

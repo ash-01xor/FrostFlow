@@ -18,7 +18,7 @@
     "stage_tests/test_p4.py": "774b676f1df004329f6f28157b98e532852f45f3bd52c608ab11e1c8aefe98c5",
     "stage_tests/check_p4_investigation.py": "3b36036a6d82168ca2d32e9a837ccb9cbacf7cf4e1b3b31ccdb28fd2e6e54c03",
     "compliance/p4/execution-log.xes": "0502a9adf3799ff0cdb4658eecbbc04f0a3bc23d87c53a722eee988d0998d701",
-    "compliance/p4/historical/fd021988-execution-log.xes": "74851a34041f83376c1014cb9b38c2ee3abfc8fc9adbda4114402a58d435539f",
+    "https://github.com/ash-01xor/FrostFlow/blob/a1fce9a1eeae9a88858615df35a1455843acbb52/compliance/p4/historical/fd021988-execution-log.xes": "74851a34041f83376c1014cb9b38c2ee3abfc8fc9adbda4114402a58d435539f",
     "compliance/p4/screenshots/processdoctor-ed88d16d-conforming.png": "eb5533ea8b158b5f19f10b518aff90663c494d3fb17969db97b54f5352f1d5fc"
   },
   "model": {
@@ -629,7 +629,7 @@
         "GPS_TICK_SECONDS": 5,
         "testedCommit": "f9a92eec773f54f43b4fa247f57a404eb74c13e7"
       },
-      "log": "historical/pr10-execution-log.xes",
+      "log": "https://github.com/ash-01xor/FrostFlow/blob/a1fce9a1eeae9a88858615df35a1455843acbb52/compliance/p4/historical/pr10-execution-log.xes",
       "scope": "PR #10 code before the monitoring foundation (legacy unmonitored shipments, pre-v1 contract); historical, not combined foundation/P4 evidence"
     },
     "pr10TestedCommit": "f9a92eec773f54f43b4fa247f57a404eb74c13e7",
@@ -952,7 +952,7 @@
           "pending": []
         }
       },
-      "log": "historical/fd021988-execution-log.xes",
+      "log": "https://github.com/ash-01xor/FrostFlow/blob/a1fce9a1eeae9a88858615df35a1455843acbb52/compliance/p4/historical/fd021988-execution-log.xes",
       "durationSeconds": 455,
       "environment": {
         "host": "macOS arm64 (owner's MacBook Pro), Docker Desktop, Docker 29.9.3",
@@ -990,11 +990,11 @@
       "violatingVariants": 0,
       "structuralViolations": 0,
       "coverageThreshold": 100,
-      "screenshot": "compliance/p4/screenshots/processdoctor-conforming.png",
+      "screenshot": "https://github.com/ash-01xor/FrostFlow/blob/a1fce9a1eeae9a88858615df35a1455843acbb52/compliance/p4/screenshots/processdoctor-conforming.png",
       "screenshotSha256": "039ddca943cae0077921cb553d84d00f6f1616f958b5328a08e24323d50e81b9",
       "roleFinding": "Against the executed graph with role assignments (dcr/p4_quality_investigation.xml), ProcessDoctor reported all 4 variants violating with cost Infinity, also when the log carried the DCR roles in org:resource and org:role (screenshots/processdoctor-model-with-roles.png). rules.xml is therefore the executed graph without <roles>: same 16 events, 83 relations and initial marking (checked by stage_tests/test_p4.py). Local replay is valid and accepting against both.",
       "roleFindingScreenshot": "compliance/p4/screenshots/processdoctor-model-with-roles.png",
-      "scope": "Applies to the fd021988 log (now compliance/p4/historical/fd021988-execution-log.xes) against rules.xml; not to the current execution-log.xes."
+      "scope": "Applies to the fd021988 log (now https://github.com/ash-01xor/FrostFlow/blob/a1fce9a1eeae9a88858615df35a1455843acbb52/compliance/p4/historical/fd021988-execution-log.xes) against rules.xml; not to the current execution-log.xes."
     },
     "d2558070LiveExecution": {
       "status": "PASS",
