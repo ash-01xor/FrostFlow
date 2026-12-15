@@ -2,7 +2,7 @@
 
 **Owner:** Abid Hasan · **Contract:** [foundation handover v1](P4-FOUNDATION-HANDOVER.md) · **Model:** [`dcr/p4_quality_investigation.xml`](../dcr/p4_quality_investigation.xml) ([PDF](../dcr/p4_quality_investigation.pdf), [AS-IS BPMN PDF](../dcr/p4_as_is.pdf)) · **Code:** [`deployer/quality.py`](../deployer/quality.py), [`deployer/dcr_client.py`](../deployer/dcr_client.py) · **Evidence:** [`compliance/p4/`](../compliance/p4/)
 
-The original implementation (PR #10) was reverted by PR #11 so that the monitoring foundation (PR #9) could merge first. This replacement branch restores it by reverting removal commit `31ad23b` on merged main `ae941cc` and adapts it to the foundation contract; see [sequencing](P4-INTEGRATION-SEQUENCING.md#checkpoint-4--replacement-p4-pr).
+The original implementation (PR #10) was reverted by PR #11 so that the monitoring foundation (PR #9) could merge first. This replacement branch restores it by reverting removal commit `31ad23b` on merged main `ae941cc` and adapts it to the foundation contract; see [PR #12](https://github.com/ash-01xor/FrostFlow/pull/12).
 
 ## What P4 does
 
