@@ -112,11 +112,8 @@ Each result applies only to the revision it was produced on; later code changes 
 | Synthetic forbidden traces (9) | graph only | `compliance/p4/invalid-traces.json` | all rejected |
 | Combined foundation/P4 live run (4 scenarios on monitored shipments; Zeebe 8.8.0, Siddhi, **P4 in the dcrgraphs.net repository**, graph `2015919`) | `35d154a` (final PR #12 code, both review passes) | `stage_tests/check_p4_investigation.py` → `compliance/p4/execution-log.xes` | PASS, run `ed88d16d` (454 s, fresh `p4-04` data, simulations `2110252`–`2110255`): release → admitted (2), replace/return → rejected (2); receipt released the vehicle while held in all four; monitoring finalized; forbidden actions refused; run 4 refused the decision until version 2 was reassessed; 4 traces valid and accepting |
 | Earlier live run `d2558070` (P4 in the repository) | `3576812` (before the second review pass) | `verification.json` → `historical`; log in commit `52f5e6b` | PASS; historical only |
-| Earlier combined live run `fd021988` (local DCR engine) | `95e4a85` (before the review fixes) | `compliance/p4/historical/fd021988-execution-log.xes`, `verification.json` → `historical` | PASS; historical only |
-| PR #10 live run `900821e9` (pre-foundation, unmonitored, pre-v1 contract) | `f9a92ee` (PR #10 code) | `compliance/p4/historical/` | historical only; not evidence for this branch |
 | dcrgraphs.net Active Repository API (`stage_tests/check_dcr_repository.py`) | `9eebc56` | `compliance/p4/verification.json` → `dcrRepositoryApi` | PASS on graph `2015919`, simulation `2109421`: 9 steps match the local engine; early `CloseInvestigation` refused (HTTP 400). Direct API check, not a full-stack run in repository mode |
 | ProcessDoctor (owner, manual) for the current log `ed88d16d` | `35d154a` | `compliance/p4/screenshots/processdoctor-ed88d16d-conforming.png`, `verification.json` → `processDoctor` | PASS: against `rules.xml`, 4/4 conforming variants, 0 violations, coverage 100 |
-| ProcessDoctor for the historical log `fd021988` | `95e4a85` | `compliance/p4/screenshots/processdoctor-conforming.png`, `verification.json` → `historical.fd021988ProcessDoctor` | PASS: against `rules.xml`, 4/4 conforming variants, 0 violations, coverage 100; does not cover the current log |
 
 ```bash
 .venv/bin/python -m unittest discover -s stage_tests -p 'test_p4*.py' -v
@@ -126,7 +123,7 @@ Each result applies only to the revision it was produced on; later code changes 
 
 The last command exits 1 only because simulator run 4 is intentionally unfinished.
 
-**Live run** (fresh paired version-3 dataset, simulator on, Compose defaults, `GPS_TICK_SECONDS=15` so a delay risk can be raised in transit), following the [run guide](RUNNING.md#p4-investigation-live-run):
+**Live run** (fresh paired version-3 dataset, simulator on, Compose defaults, `GPS_TICK_SECONDS=15` so a delay risk can be raised in transit), following the [fresh-dataset setup](RUNNING.md#starting-a-fresh-dataset):
 
 ```bash
 .venv/bin/python stage_tests/check_p4_investigation.py --base http://localhost:5001

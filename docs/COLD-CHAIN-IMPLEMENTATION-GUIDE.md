@@ -20,7 +20,7 @@ of a new linked shipment through P1–P3. Rejected/cancelled replacements fail f
 Container excursion/combined-risk CEP, independent Open-Meteo current conditions and P3
 monitoring finalization are implemented in the [foundation](PRE-P4-FOUNDATION.md).
 Cooling/recovery automation remains planned. P6 supplier claims are implemented; the [independent integration supplement](../compliance/p6/review22/verification.json) records five live claim completions and 140 passing offline tests at `163bd16`. See the [P5 guide](P5-CORRECTIVE-FULFILMENT.md)
-and [verification commands/evidence](RUNNING.md#automated-verification) for tested revisions and limits.
+and [merged-main verification record](../compliance/merged-main-verification.json) for tested revisions and limits.
 
 ## 1. What problem are we solving?
 
