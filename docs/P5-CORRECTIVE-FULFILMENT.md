@@ -147,7 +147,7 @@ one structural violation (expected). External results and exact input hashes are
 | Main integration — 22 November 2026 | Daniel merged PR #14 as `b3f6102`; application/BPMN source unchanged from the reviewed code; smoke was pending at that checkpoint |
 
 Documentation impact: README, run guide, implementation guide, integration agreement,
-this P5 guide, P4 investigation/handover guides, task board, AGENTS.md and AI-use record are updated. The full P1–P6 target
+this P5 guide and P4 investigation/handover guides are updated. The full P1–P6 target
 and unconfirmed shared-integration ownership remain explicit; Sai Shashank Maktala owns P6. Earlier runtime and
 conformance evidence is unchanged; the PDF-only review correction is recorded separately.
 The PDF and ownership corrections are included in the merged PR. The latest integrated
